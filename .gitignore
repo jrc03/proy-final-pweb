@@ -1,0 +1,5 @@
+bookmanager/config/database.local.php
+.playwright-cli/
+/database/Base Datos Libreria.sql
+/graphify-out/
+/output/bookmanager-infinityfree.zip
