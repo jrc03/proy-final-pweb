@@ -18,6 +18,7 @@ unset($_SESSION['flash']);
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle) ?> · BookManager</title>
+    <link rel="icon" href="<?= e(appUrl('assets/favicon.png')) ?>" type="image/png">
     <link rel="stylesheet" href="<?= e(appUrl('assets/vendor/sb-admin.css')) ?>">
     <link rel="stylesheet" href="<?= e(appUrl('assets/bookmanager.css')) ?>">
 </head>
