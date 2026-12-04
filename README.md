@@ -26,8 +26,4 @@ UNION ALL SELECT 'titulos', COUNT(*) FROM titulos;
 
 Las [capturas locales](docs/capturas-locales/) documentan el inicio, ambos CRUD y el cambio de editorial de un título de prueba.
 
-## Publicación en InfinityFree
 
-1. Crea el sitio y su base de datos desde el panel de InfinityFree. En phpMyAdmin, selecciona esa base e importa [`database/bookmanager-infinityfree.sql`](database/bookmanager-infinityfree.sql), que contiene las tres tablas del proyecto con el esquema y los datos originales.
-2. Sube **el contenido** de `bookmanager/` a `htdocs/`, con `index.php` directamente dentro de `htdocs/`. En `htdocs/config/`, configura `database.local.php` con el host, el nombre completo de la base y el usuario asignados por InfinityFree, junto con la contraseña correspondiente. Crea el archivo a partir del ejemplo y guárdalo únicamente en el entorno de despliegue.
-3. Abre el subdominio asignado y navega por Inicio, Tiendas y Títulos. Crea, edita y elimina un registro de prueba nuevo por módulo. En Títulos cambia la editorial y verifica que el cambio persiste al recargar.
